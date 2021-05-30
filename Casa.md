@@ -1,0 +1,1 @@
+![Lute com determinação, abrace a vida com paixão, perca com classe e vença com ousadia, porque o mundo pertence a quem se atreve e a vida é muito para ser insignificante.](https://theawakeningofhesunmoon.blogspot.com/)Welcome to the meu-blog wiki!
